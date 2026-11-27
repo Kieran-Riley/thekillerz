@@ -34,6 +34,8 @@ A static, single-page site with no build step, apart from the Tailwind CSS (see 
 | `tailwind.css` | Precompiled Tailwind output. Don't edit it by hand |
 | `images/` | Full-size photos; `images/thumbs/` holds the 800px gallery thumbnails |
 | `CNAME` | Custom domain for GitHub Pages |
+| `robots.txt`, `sitemap.xml` | Tell search engines (and AI crawlers) what to index |
+| `llms.txt` | Plain-English fact sheet for AI assistants like ChatGPT, Claude and Perplexity. Update it if the line-up or key facts change |
 
 ## Running it locally
 

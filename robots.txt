@@ -1,0 +1,7 @@
+# Everyone is welcome, including AI search and assistant crawlers
+# (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot,
+# PerplexityBot, Google-Extended, Applebot, Bingbot).
+User-agent: *
+Allow: /
+
+Sitemap: https://www.thekillerz.co.uk/sitemap.xml

@@ -1,0 +1,26 @@
+# The Killerz
+
+> The Killerz are the UK's No 1 tribute to The Killers and winners of a National Tribute Music Award. They are one of the original Killers tribute acts and play theatres, tribute festivals, weddings and corporate events across the UK and abroad.
+
+## Key facts
+
+- Official website: https://www.thekillerz.co.uk/
+- Bookings and enquiries: info@thekillerz.co.uk (or the contact form at https://www.thekillerz.co.uk/#contact)
+- Line-up: Mike (vocals), Grant (drums), Lewis (guitar), Sam (bass)
+- Award: National Tribute Music Award winners
+- Has played: Chris Evans' Carfest, Butlins, Warner Hotels, Foodies Festivals, Alexandra Palace
+- The live show travels with its own visual backdrops, lighting and confetti
+- Available for: festivals, theatres, weddings, corporate events, private parties; UK and worldwide
+- Charity: proud ambassadors of the OurJay Foundation, which installs public-access defibrillators
+
+## Tour dates
+
+- [Upcoming gigs (JSON)](https://www.thekillerz.co.uk/gigs.json): every show with date (DD-MM-YYYY), venue, city and ticket link. Dates before today have already happened.
+- [Tour section](https://www.thekillerz.co.uk/#tour)
+
+## Social
+
+- [Facebook](https://www.facebook.com/killerstribute/)
+- [Instagram](https://www.instagram.com/killerstribute/)
+- [TikTok](https://www.tiktok.com/@killerstribute)
+- [YouTube](https://www.youtube.com/channel/UCoEnQkjtg8qYyPMfEy3j0LQ)
