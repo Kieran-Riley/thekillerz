@@ -108,10 +108,10 @@ const renderEventSchema = () => {
     const schema = {
         '@context': 'https://schema.org',
         '@type': 'MusicGroup',
-        '@id': 'https://www.thekillerz.co.uk/#band',
+        '@id': 'https://thekillerz.co.uk/#band',
         name: 'The Killerz',
         description: "The UK's No 1 tribute to The Killers.",
-        url: 'https://www.thekillerz.co.uk/',
+        url: 'https://thekillerz.co.uk/',
         email: 'info@thekillerz.co.uk',
         sameAs: [
             'https://www.facebook.com/killerstribute/',
@@ -127,9 +127,9 @@ const renderEventSchema = () => {
                 description: `The Killerz, the UK's No 1 tribute to The Killers, live at ${gig.venue}, ${gig.city}.`,
                 startDate: `${year}-${month}-${day}`,
                 eventStatus: 'https://schema.org/EventScheduled',
-                image: 'https://www.thekillerz.co.uk/images/band-shot.jpg',
+                image: 'https://thekillerz.co.uk/images/band-shot.jpg',
                 eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-                performer: { '@type': 'MusicGroup', '@id': 'https://www.thekillerz.co.uk/#band', name: 'The Killerz' },
+                performer: { '@type': 'MusicGroup', '@id': 'https://thekillerz.co.uk/#band', name: 'The Killerz' },
                 location: {
                     '@type': 'Place',
                     name: gig.venue,

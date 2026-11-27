@@ -4,8 +4,8 @@
 
 ## Key facts
 
-- Official website: https://www.thekillerz.co.uk/
-- Bookings and enquiries: info@thekillerz.co.uk (or the contact form at https://www.thekillerz.co.uk/#contact)
+- Official website: https://thekillerz.co.uk/
+- Bookings and enquiries: info@thekillerz.co.uk (or the contact form at https://thekillerz.co.uk/#contact)
 - Line-up: Mike (vocals), Grant (drums), Lewis (guitar), Sam (bass)
 - Award: National Tribute Music Award winners
 - Has played: Chris Evans' Carfest, Butlins, Warner Hotels, Foodies Festivals, Alexandra Palace
@@ -15,8 +15,8 @@
 
 ## Tour dates
 
-- [Upcoming gigs (JSON)](https://www.thekillerz.co.uk/gigs.json): every show with date (DD-MM-YYYY), venue, city and ticket link. Dates before today have already happened.
-- [Tour section](https://www.thekillerz.co.uk/#tour)
+- [Upcoming gigs (JSON)](https://thekillerz.co.uk/gigs.json): every show with date (DD-MM-YYYY), venue, city and ticket link. Dates before today have already happened.
+- [Tour section](https://thekillerz.co.uk/#tour)
 
 ## Social
 

@@ -6,7 +6,7 @@
 
 <p align="center">
   The UK's No&nbsp;1 tribute to The Killers. This repo holds the official website.<br>
-  <a href="https://www.thekillerz.co.uk"><strong>thekillerz.co.uk</strong></a>
+  <a href="https://thekillerz.co.uk"><strong>thekillerz.co.uk</strong></a>
 </p>
 
 ---

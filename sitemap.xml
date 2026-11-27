@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://www.thekillerz.co.uk/</loc>
+    <loc>https://thekillerz.co.uk/</loc>
     <lastmod>2026-11-27</lastmod>
-    <image:image><image:loc>https://www.thekillerz.co.uk/images/band-shot.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.thekillerz.co.uk/images/queenshall.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.thekillerz.co.uk/images/confetti-todd.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.thekillerz.co.uk/images/las%20vegas.jpg</image:loc></image:image>
+    <image:image><image:loc>https://thekillerz.co.uk/images/band-shot.jpg</image:loc></image:image>
+    <image:image><image:loc>https://thekillerz.co.uk/images/queenshall.jpg</image:loc></image:image>
+    <image:image><image:loc>https://thekillerz.co.uk/images/confetti-todd.jpg</image:loc></image:image>
+    <image:image><image:loc>https://thekillerz.co.uk/images/las%20vegas.jpg</image:loc></image:image>
   </url>
 </urlset>
